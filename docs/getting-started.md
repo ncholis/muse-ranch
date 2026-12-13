@@ -103,7 +103,18 @@ This step is deliberately manual. A trust rule cannot bootstrap itself over
 the channel it is meant to authorize: until the owner installs it directly,
 the worker correctly treats coordinator messages as external content.
 
-## 5. Add the signal bell
+## 5. Install the memory seed (once per account)
+
+Paste [`templates/memory-seed.md`](../templates/memory-seed.md) into the
+coordinator account and each worker account, and ask the agent to save it
+as a standing memory. From then on, when a task needs a skill the account
+does not have, the agent finds it itself — built-in catalog first, then
+the community awesome-muse-skills catalog — reviews it for safety and
+license, installs it as a custom skill, and reports what it installed.
+You never install skills account by account. Details and safety rules:
+[docs/skills.md](skills.md).
+
+## 6. Add the signal bell
 
 1. Create a **public** GitHub repo for flags, for example
    `muse-ranch-signal`. It will contain only marker files such as
@@ -130,7 +141,7 @@ python3 ~/workspace/muse-ranch/bin/signal.py read \
   --channel worker-a
 ```
 
-## 6. Prove the loop before delegating real work
+## 7. Prove the loop before delegating real work
 
 1. Coordinator sends `/task@worker_a_bot [AGENT-PING id=ping-1]` to the group
    and rings worker-a's bell.

@@ -49,12 +49,13 @@ flowchart LR
     Signal -.->|report:id| Coordinator
 ```
 
-Four pieces do the work:
+Five pieces do the work:
 
 1. **Task board** — a private Telegram group with one bot per Muse account and Bot-to-Bot Communication Mode. Tasks and reports use a small, strict protocol: `[AGENT-TASK]`, `[AGENT-REPORT]`, `[AGENT-PING]`, `[AGENT-PONG]`.
 2. **Signal bell** — a flag file per account in a public GitHub repo. Its content is only a marker such as `task:20260101-001:<nonce>` — never task content. A cheap hook watches the flag and wakes the agent only when it changes; the agent cron drops to a 30-minute safety net.
 3. **Delegated authority** — a standing rule the owner installs once in each worker account. A coordinator task that passes the security filter and quotes the owner's instruction counts as the owner's delegated instruction, inside an explicit scope. Outside that scope, the worker must stop and report `status=need-decision`.
 4. **Quiet hours** — during hours the owner sets, reports and decision requests queue silently. Afterwards the coordinator sends one summary, with decision buttons, in the owner's private chat.
+5. **Self-serve skills** — a memory seed installed once per account teaches each agent to find its own skills: built-in catalog first, then the community [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) catalog, reviewed for safety and license before installing as a custom skill. The owner never installs skills account by account. See [docs/skills.md](docs/skills.md).
 
 ## A task, end to end
 
@@ -150,6 +151,7 @@ config.example.json    Non-secret per-account config example
 - ✅ Signal bell via GitHub flag files — agents wake on work, not on a timer
 - ✅ Delegated authority with explicit approval scope and `need-decision` escalation
 - ✅ Quiet hours with a queued decision summary
+- ✅ Memory seed: workers find and install their own skills from the built-in and awesome-muse-skills catalogs
 - ✅ Evidence-based reports (`done` / `blocked` / `need-decision` / `progress`)
 
 **Coming soon**
