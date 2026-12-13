@@ -33,6 +33,18 @@ No connector needs to be bought for Muse Ranch itself. Telegram bots and
 a public GitHub signal repo are free; any paid service is only whatever a
 worker's own job already uses.
 
+## 0. Give each new account its first memory
+
+When you create a Muse account for the team, paste
+[`templates/first-memory.md`](../templates/first-memory.md) into its
+first chat before installing anything. Fill in the account name, avatar,
+language, teammates, bot usernames, delegated scope, and quiet hours.
+The account saves it as a standing memory, so identity, team flow,
+delegation boundaries, quiet hours, self-serve skills, and the working
+standard are in place from day one — every later step lands on an agent
+that already knows who it is. The worker standing rule in step 4 then
+authorizes the coordinator channel itself.
+
 ## 1. Create one bot per Muse account
 
 In [@BotFather](https://t.me/BotFather), for each account:
