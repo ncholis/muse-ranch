@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Muse Ranch</title>
+  <desc id="desc">One chat. Many Muse accounts. Zero account-hopping.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#111a33"/>
+      <stop offset="1" stop-color="#1b2a52"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f5c542"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="1120" cy="40" r="190" fill="#f5c542" opacity="0.08"/>
+  <circle cx="120" cy="330" r="150" fill="#4f7cff" opacity="0.12"/>
+  <!-- hub and spokes -->
+  <g stroke="#8fb0ff" stroke-width="3" opacity="0.85">
+    <line x1="205" y1="180" x2="330" y2="92"/>
+    <line x1="205" y1="180" x2="345" y2="180"/>
+    <line x1="205" y1="180" x2="330" y2="268"/>
+  </g>
+  <circle cx="205" cy="180" r="58" fill="#f8fafc"/>
+  <circle cx="205" cy="180" r="58" fill="none" stroke="url(#accent)" stroke-width="6"/>
+  <text x="205" y="196" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800" fill="#111a33">1</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#e8eefc">
+    <circle cx="360" cy="88" r="34" fill="#1e2c52" stroke="#8fb0ff" stroke-width="3"/>
+    <text x="360" y="97" text-anchor="middle">A</text>
+    <circle cx="378" cy="180" r="34" fill="#1e2c52" stroke="#8fb0ff" stroke-width="3"/>
+    <text x="378" y="189" text-anchor="middle">B</text>
+    <circle cx="360" cy="272" r="34" fill="#1e2c52" stroke="#8fb0ff" stroke-width="3"/>
+    <text x="360" y="281" text-anchor="middle">C</text>
+  </g>
+  <text x="470" y="148" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="850" letter-spacing="-1" fill="#ffffff">Muse Ranch</text>
+  <rect x="474" y="172" width="118" height="7" rx="3.5" fill="url(#accent)"/>
+  <text x="470" y="224" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#c9d6f5">One chat. Many Muse accounts.</text>
+  <text x="470" y="264" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#f5c542">Zero account-hopping.</text>
+</svg>

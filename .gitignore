@@ -1,0 +1,15 @@
+# Per-account local state — never commit
+config.json
+state.json
+
+# Secrets
+.env
+*.env
+*secret*
+*token*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
