@@ -11,6 +11,28 @@ You need:
 - A GitHub account (for the public signal-flag repo)
 - About 30–45 minutes for the first pair, less for each worker after that
 
+### Connectors each Muse account needs
+
+Connectors do not carry over between Muse accounts. Set these up **in
+every account** that needs them:
+
+| Connector | Coordinator | Each worker | Why |
+|---|---|---|---|
+| Telegram (custom connector `custom.telegram`) | Required | Required | Poll and post on the private task board with that account's own bot token |
+| GitHub | Required | Required if the worker rings the bell back | Push signal-flag files to the public signal repo |
+| Job connectors (email, commerce, social, files, etc.) | Only if the coordinator does that job | Only in the worker that owns that job | A worker can only use accounts connected inside its own Muse account |
+
+For GitHub, connecting the account is not enough: in the GitHub App
+installation settings, select the signal repository **and press Save**.
+A selected-but-unsaved repository still returns `403 Resource not
+accessible by integration` when an agent tries to push a signal flag.
+Grant the app read/write access to code for that repository, and verify
+with a test ring before delegating real work.
+
+No connector needs to be bought for Muse Ranch itself. Telegram bots and
+a public GitHub signal repo are free; any paid service is only whatever a
+worker's own job already uses.
+
 ## 1. Create one bot per Muse account
 
 In [@BotFather](https://t.me/BotFather), for each account:

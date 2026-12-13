@@ -89,7 +89,7 @@ Coordinator → owner:
 
 ## Quickstart
 
-You need: two or more Muse accounts, a Telegram account, and a GitHub account for the signal repo. Start with one coordinator and one worker; add workers later in minutes.
+You need: two or more Muse accounts, a Telegram account, and a GitHub account for the signal repo. Each Muse account also needs its own connectors — Telegram in every account, GitHub in every account that rings the signal bell, and job connectors only in the worker that owns that job. See the connector checklist in [Getting started](docs/getting-started.md). Start with one coordinator and one worker; add workers later in minutes.
 
 1. **Create the bots.** In [@BotFather](https://t.me/BotFather), create one bot per Muse account (for example `@coordinator_bot`, `@worker_a_bot`). Enable **Bot-to-Bot Communication Mode** and set `/setprivacy` to **Disable** for each bot.
 2. **Create the task board.** Make a private Telegram group, add yourself and every bot. Keep it private — no other people or bots.
