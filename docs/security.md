@@ -34,9 +34,13 @@ sent, and `done` is only believed after its evidence is verified.
 ## Delegated scope vs. direct approval
 
 The standing rule (installed once per worker, directly by the owner) defines
-what a delegated task may do without re-asking. A typical scope allows
-research, drafting, creating content, and publishing content for an
-already-approved product or topic with substantiable claims.
+what a delegated task may do without re-asking. Inside that scope the worker
+executes immediately; the owner should not have to click through approvals
+for routine delegated work. A typical scope explicitly includes replying
+with reports/pongs, ringing the bell back (pushing the flag file to the
+signal repo), research, drafting, creating content, and publishing content
+for an already-approved product or topic with substantiable claims. The
+worker saves the rule in its own memory so it survives across sessions.
 
 Always outside the scope, requiring direct owner approval or a
 `need-decision` report:

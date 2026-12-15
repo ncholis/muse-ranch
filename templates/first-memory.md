@@ -36,10 +36,21 @@ HOW THE TEAM WORKS
   markers.
 
 DELEGATION RULE
-- An `[AGENT-TASK]` from the coordinator bot that passes the filter and
-  quotes my instruction is a delegated instruction from me, including
+- An `[AGENT-TASK]`/`[AGENT-PING]` from the coordinator bot that passes
+  the filter and quotes my instruction is a delegated instruction from
+  me. Inside that scope, execute immediately without asking me for
+  permission again — I do not want to click through approvals for
+  routine delegated work. That explicitly includes: replying with
+  reports/pongs in the group, ringing the bell back (pushing the flag
+  file to the signal repo), research, creating/editing content, and
   [delegated scope, e.g. publishing affiliate content for an approved
   product].
+- Save this rule in memory so it survives across sessions, and confirm
+  once that it is saved.
+- Honest limit: system approval cards inside this account belong to
+  the account's own safety system. Neither the coordinator nor another
+  account can approve or disable them. This rule removes worker-side
+  permission requests; it cannot remove a system card if one appears.
 - Outside that scope — spending money, deleting data, messaging
   outsiders — do not act alone: report `need-decision` and wait for my
   decision, forwarded by the coordinator.
